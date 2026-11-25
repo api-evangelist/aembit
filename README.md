@@ -166,6 +166,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Aembit Policy Api Phrasing Overlay](https://apis.io/overlays/aembit/aembit-policy-api-phrasing-overlay/)
 - …and 14 more published on APIs.io
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aembit API Rules](https://apis.io/rules/aembit/aembit-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -175,17 +181,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Aembit Trust Center](https://apis.io/security/aembit/aembit-trust-center/)
 - [Aembit Vulnerability Disclosure](https://apis.io/security/aembit/aembit-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Aembit Plans Pricing](https://apis.io/plans/aembit/aembit-plans-pricing/)
+- [Aembit Price Estimates](https://apis.io/plans/aembit/aembit-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Aembit Rate Limits](https://apis.io/rate-limits/aembit/aembit-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Aembit Finops](https://apis.io/finops/aembit/aembit-finops/)
 
 ## Where to find this API
 
@@ -210,18 +223,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 72.6** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 74.5** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
 | Contract quality | 60.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 84.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 78.6 |
 | Developer ergonomics | 76.8 |
-| Access clarity | 85.5 |
+| Access clarity | 90.4 |
 
-**Agent readiness 52.7** — agent-ready (gated down from agent-native)
+**Agent readiness 48.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -241,11 +254,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
