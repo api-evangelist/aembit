@@ -1,0 +1,119 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://aembit.io/pricing/
+sources:
+- https://aembit.io/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T120612
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Teams
+published: true
+note: Two pricing tables (Agentic AI and Workloads), each with free Starter, $20 per agent/workload per
+  month Teams, and Custom Enterprise. FAQ states free plan covers up to 10 workloads or 3 AI agents.
+plan_count: 6
+currency: USD
+plans:
+- name: Agentic AI - Starter
+  price_text: Free!
+  period: month
+  unit: AI agent
+  included_quota: 3 AI Agents, Blended Identity via Human IdPs, Single MCP Identity Gateway, 5 MCP Authorization
+    Service Policies, 24 Hours of Event Log Retention, Community Support
+  overage: When you exceed the free plan's usage limit, we'll automatically upgrade you to a free trial
+    of the Enterprise plan.
+- name: Agentic AI - Teams
+  price_text: $20 /agent/mo
+  price: 20
+  currency: USD
+  period: month
+  unit: agent
+  included_quota: 10 AI Agents, Grow to 500 Agents, Customizable MCP Identity Gateway, Unlimited Authorization
+    Service Policies, 7 Days of Event Log Retention, Live Support During Business Hours
+- name: Agentic AI - Enterprise
+  price_text: Custom
+  period: none
+  included_quota: Unlimited AI Agents, Customizable MCP Identity Gateway, Unlimited Authorization Service
+    Policies, Custom Event Log Retention, Conditional Access, 24x7 Support
+- name: Workloads - Starter
+  price_text: Free!
+  period: month
+  unit: workload
+  included_quota: 10 Workloads (clients and services), 10 Access Policies, 24 Hours of Event Log Retention,
+    Community Support
+- name: Workloads - Teams
+  price_text: $20 /workload/mo
+  price: 20
+  currency: USD
+  period: month
+  unit: workload
+  included_quota: 10 Workloads (clients and services), Grow to 50 Workloads, 24 Hours of Event Log Retention,
+    Live Support During Business Hours
+- name: Workloads - Enterprise
+  price_text: Custom
+  period: none
+  included_quota: Unlimited Workloads, Unlimited Access Policies, Custom Event Log Retention, Conditional
+    Access, 24x7 Support
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - metered
+  - seat
+  - subscription
+  units:
+  - seat
+  plans:
+  - name: Agentic AI - Starter
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Agentic AI - Teams
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Agentic AI - Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Workloads - Starter
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Workloads - Teams
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Workloads - Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
